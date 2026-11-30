@@ -1,9 +1,9 @@
 cask "orca" do
   on_linux do
     appimage = on_arch_conditional arm: "orca-linux-arm64.AppImage", intel: "orca-linux.AppImage"
-    version "1.4.281"
-    sha256 arm64_linux:  "30f6e511f7373fbc618baef1365655ad871f9ad841a2f6a88200aa38d0c48c6e",
-           x86_64_linux: "4cf748cb5b360a1f532845ad88fcf54a99045274ae994fc4d914b73a98b9d893"
+    version "1.4.284"
+    sha256 arm64_linux:  "c0a4b3b4ac429df8da4de19142242c67456e63edac653025b879148b9bbdec61",
+           x86_64_linux: "7b44ed6dac132a837849156638fda926db74b94ea014bda46804c7b181839a20"
 
     url "https://github.com/stablyai/orca/releases/download/v#{version}/#{appimage}"
 
