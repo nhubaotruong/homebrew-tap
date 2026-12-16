@@ -1,8 +1,8 @@
 cask "aws-session-manager-plugin" do
   os linux: "linux"
 
-  version "1.2.896.0"
-  sha256 "53f51fcc67314a4bf85888a38a3967cd41f8d0f28a60a9469a63acf935ba713e"
+  version "1.2.936.0"
+  sha256 "f042771a760edf8397c05bcd163179b60016ef2c374cab8df3d9da91e5da6200"
 
   url "https://s3.amazonaws.com/session-manager-downloads/plugin/#{version}/ubuntu_64bit/session-manager-plugin.deb"
   name "AWS Session Manager Plugin"
