@@ -1,8 +1,8 @@
 cask "docker-sbx" do
   os linux: "linux"
 
-  version "0.56.0"
-  sha256 "4fae2e0517af832b9a202ca1d26fa59292ee58be312559cc9b2225e29b455ed8"
+  version "0.57.0"
+  sha256 "115ff8ba8d12d5fab74e82191ca21219acb34f203674c11f6eef71ed745c6089"
 
   url "https://github.com/docker/sbx-releases/releases/download/v#{version}/DockerSandboxes-linux.tar.gz"
   name "Docker Sandboxes"
