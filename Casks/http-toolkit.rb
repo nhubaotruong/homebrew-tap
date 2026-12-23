@@ -2,11 +2,11 @@ cask "http-toolkit" do
   arch arm: "arm64", intel: "x64"
   os linux: "linux"
 
-  version "1.27.4"
+  version "1.28.0"
 
   on_linux do
-    sha256 arm64_linux:  "a853b2d61c33a717e049caca9a275cf73898948942277dbef729edff16258e0f",
-           x86_64_linux: "c4c665388f48d9d58b3593ff857dc69483c1393f6e4fb12fe7da83f7a5db5a30"
+    sha256 arm64_linux:  "8ba07eef4509502df273e29d2261549a0e9eb618e65a5865390a331d02e4e422",
+           x86_64_linux: "69dd8d8a3263a29ed4b162ae7281d89cb24bcc4f49ee035d667dc0aa042615c6"
 
     url "https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v#{version}/HttpToolkit-#{version}-linux-#{arch}.zip"
   end
