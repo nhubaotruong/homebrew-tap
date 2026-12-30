@@ -3,9 +3,9 @@ cask "claude-desktop" do
   os linux: "linux"
 
   on_linux do
-    version "3.3.27+claude20.3155.2"
-    sha256 arm64_linux:  "0f4e299dbffd9cec7bc96be3cdfdbe4f0576fa1e24559f30caa27ff7ddb3ce67",
-           x86_64_linux: "e99991bef3885b50237c0abd65259d2c501f1d4f86638efc708320f0e9dbcdd0"
+    version "3.3.27+claude20.10192.0"
+    sha256 arm64_linux:  "6c78539db1566d2282727a2847f2619bd8dda26dc85a33342d65765a0cc9eb84",
+           x86_64_linux: "313e8ac26ff2a2964d8af8c9b85197edcb6897fd1e27bbbe1aaa25241ab762ad"
 
     claude_version = version.split("+claude")[1]
     url "https://github.com/aaddrick/claude-desktop-debian/releases/download/v#{version.gsub("+", "%2B")}/claude-desktop_#{claude_version}_#{arch}.deb"
